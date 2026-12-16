@@ -1,0 +1,17 @@
+# Core (torch is preinstalled on Colab; install it yourself elsewhere)
+transformers>=4.40
+datasets>=2.18
+sentencepiece>=0.1.99      # T5 tokenizer (closed-book baseline)
+faiss-cpu>=1.7.4           # dense index (CPU is enough for ~200k passages)
+bm25s>=0.2.0               # BM25 over our sub-corpus
+PyStemmer>=2.2             # stemming for BM25
+ijson>=3.2                 # streaming the large DPR results JSON
+numpy
+pandas
+matplotlib
+tqdm
+pytest
+
+# Optional, only for the full-Wikipedia BM25 pool (role A, see docs/PLAN.md).
+# Needs Java 21:  apt-get install -y openjdk-21-jdk-headless
+# pyserini>=0.24

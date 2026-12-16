@@ -3,7 +3,6 @@
 **Deadlines (TUWEL):** slides (PDF) **Jan 24, 2027** · report (PDF, NeurIPS template, 8–10 pages) +
 public GitHub link **Feb 5, 2027**. Presentation: 15–20 min + 5–10 min discussion.
 
-**Hard rule: no new experiments after Jan 18.** Every number in the slides must exist by then.
 
 ## Scope (aiming for full marks)
 
@@ -35,7 +34,7 @@ Owns: `01_prepare_questions.py`, `02_build_corpus.py`, `03_retrieve.py`, `src/ra
 - [ ] stretch, Jan 11: `hybrid_rrf`
 - [ ] report: Dataset & corpus, Retrieval methods sections
 
-### B: Generation (stronger of the two colleagues)
+### B: Generation (??)
 Owns: `04_generate.py`, `src/ragqa/generation/`, `scripts/run_grid.sh`.
 - [ ] **Dec 28**: RAG reader running on the skeleton runs; check outputs by eye
 - [ ] **Jan 3**: closed-book baselines (`t5-closed-book`, `rag-no-context`) on the 1,000 questions
@@ -43,7 +42,7 @@ Owns: `04_generate.py`, `src/ragqa/generation/`, `scripts/run_grid.sh`.
 - [ ] stretch, Jan 18: FiD fine-tune
 - [ ] report: Model architecture (RAG-Sequence vs RAG-Token, marginalisation), generation setup
 
-### C: Evaluation, analysis, integration (the other colleague)
+### C: Evaluation, analysis, integration (??)
 Owns: `05_evaluate.py`, `06_plots.py`, `src/ragqa/metrics.py`, `src/ragqa/analysis.py`, `make_mock_data.py`, tests, report/slides structure.
 - [ ] **Dec 23**: run everything on mock data (`make_mock_data.py`), understand outputs
 - [ ] **Jan 2**: Overleaf project with the NeurIPS template + section skeleton (`docs/REPORT_OUTLINE.md`); results tables auto-generated from `metrics.csv`

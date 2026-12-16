@@ -30,7 +30,7 @@ tests/              pytest suite (runs on CPU without downloads)
 Open `notebooks/00_skeleton_colab.ipynb` in Colab and run all cells (~30–40 min, tiny corpus).
 Manually:
 ```bash
-git clone https://github.com/<OWNER>/<REPO>.git && cd <REPO>
+git clone https://github.com/salaruioana/Question-Answering-with-Retrieval-Augmented-Generation.git && cd Question-Answering-with-Retrieval-Augmented-Generation
 pip install -q -r requirements.txt && pip install -q -e .
 ROOT=/content/drive/MyDrive/rag-nq          # shared Drive folder = shared data
 

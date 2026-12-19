@@ -4,7 +4,7 @@
 public GitHub link **Feb 5, 2027**. Presentation: 15–20 min + 5–10 min discussion.
 
 
-## Scope (aiming for full marks)
+## Scope 
 
 | Item | Status in the task | Our plan |
 |---|---|---|
@@ -42,7 +42,7 @@ Owns: `04_generate.py`, `src/ragqa/generation/`, `scripts/run_grid.sh`.
 - [ ] stretch, Jan 18: FiD fine-tune
 - [ ] report: Model architecture (RAG-Sequence vs RAG-Token, marginalisation), generation setup
 
-### C: Evaluation, analysis, integration (Danylo)
+### C: Evaluation, analysis, integration (Danyil)
 Owns: `05_evaluate.py`, `06_plots.py`, `src/ragqa/metrics.py`, `src/ragqa/analysis.py`, `make_mock_data.py`, tests, report/slides structure.
 - [ ] **Dec 23**: run everything on mock data (`make_mock_data.py`), understand outputs
 - [ ] **Jan 2**: Overleaf project with the NeurIPS template + section skeleton (`docs/REPORT_OUTLINE.md`); results tables auto-generated from `metrics.csv`
@@ -51,10 +51,6 @@ Owns: `05_evaluate.py`, `06_plots.py`, `src/ragqa/metrics.py`, `src/ragqa/analys
 - [ ] **Jan 21**: slide draft → **Jan 24 submit**
 - [ ] report: Experiments/results, analysis, conclusion
 
-### Everyone
-- Report: own sections drafted by **Jan 31**, editing pass by **Feb 3**, submit **Feb 4** (1 day buffer).
-- Weekly 15-min sync. Anyone blocked > 2 days says so in the group chat.
-- Work on branches, small PRs, `pytest -q` must pass before merging.
 
 ## Compute notes
 - Colab T4 is enough. Generation for 1,000 questions at k=10 is roughly 0.5–1 h per run; the grid is

@@ -34,7 +34,7 @@ Owns: `01_prepare_questions.py`, `02_build_corpus.py`, `03_retrieve.py`, `src/ra
 - [ ] stretch, Jan 11: `hybrid_rrf`
 - [ ] report: Dataset & corpus, Retrieval methods sections
 
-### B: Generation (??)
+### B: Generation (Nik)
 Owns: `04_generate.py`, `src/ragqa/generation/`, `scripts/run_grid.sh`.
 - [ ] **Dec 28**: RAG reader running on the skeleton runs; check outputs by eye
 - [ ] **Jan 3**: closed-book baselines (`t5-closed-book`, `rag-no-context`) on the 1,000 questions

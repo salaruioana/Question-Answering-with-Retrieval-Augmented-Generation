@@ -42,7 +42,7 @@ Owns: `04_generate.py`, `src/ragqa/generation/`, `scripts/run_grid.sh`.
 - [ ] stretch, Jan 18: FiD fine-tune
 - [ ] report: Model architecture (RAG-Sequence vs RAG-Token, marginalisation), generation setup
 
-### C: Evaluation, analysis, integration (??)
+### C: Evaluation, analysis, integration (Danylo)
 Owns: `05_evaluate.py`, `06_plots.py`, `src/ragqa/metrics.py`, `src/ragqa/analysis.py`, `make_mock_data.py`, tests, report/slides structure.
 - [ ] **Dec 23**: run everything on mock data (`make_mock_data.py`), understand outputs
 - [ ] **Jan 2**: Overleaf project with the NeurIPS template + section skeleton (`docs/REPORT_OUTLINE.md`); results tables auto-generated from `metrics.csv`
